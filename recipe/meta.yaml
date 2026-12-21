@@ -3,7 +3,7 @@
 
 package:
   name: r-nomclust
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 1d8745a5803e1e384ed7e9e5fb1662fa1392e0052e0c16127e3bd1306eaf3471
 
 build:
-  number: 1
+  number: 2
   rpaths:
     - lib/R/lib/
     - lib/
